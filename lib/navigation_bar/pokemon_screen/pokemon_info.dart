@@ -106,12 +106,12 @@ class _PokemonInfoState extends State<PokemonInfo> {
             ),
             const SizedBox(height: 10),
             Text(
-              "Peso: $weight hg",
+              "Peso: ${weight / 10} Kg",
               style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 10),
             Text(
-              "Altura: $height dm",
+              "Altura: ${height / 10} Mts",
               style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 10),

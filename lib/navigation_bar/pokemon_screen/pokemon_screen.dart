@@ -182,7 +182,9 @@ class _PokemonScreenState extends State<PokemonScreen> {
             decoration: const InputDecoration(
               hintText: "Buscar Pokémon",
               prefixIcon: Icon(Icons.search),
-              border: OutlineInputBorder(),
+              border: OutlineInputBorder(
+                borderRadius: BorderRadius.all(Radius.circular(12)),
+              ),
             ),
           ),
         ),
